@@ -1,0 +1,6 @@
+@Revision_Holistc1_ApI_HostAddress = http://localhost:5145
+
+GET {{Revision_Holistc1_ApI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
